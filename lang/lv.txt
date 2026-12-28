@@ -94,6 +94,7 @@ again = Kopēt vēlreiz
 send = Sūtīt ar {x}
 sendOrder = Nosūtīt pasūtījumu
 demoSent = Pēc tam pasūtījums tiks nosūtīts tev
+demoTalk = Klients tiks novirzīts pie tevis
 copyMsg = Kopēt ziņu
 copyOpen = Kopēt un atvērt {x}
 copied = Nokopēts

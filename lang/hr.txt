@@ -94,6 +94,7 @@ again = Kopiraj ponovno
 send = Pošalji putem {x}
 sendOrder = Pošalji narudžbu
 demoSent = Nakon toga narudžba će biti poslana vama
+demoTalk = Klijent će biti preusmjeren k vama
 copyMsg = Kopiraj poruku
 copyOpen = Kopiraj i otvori {x}
 copied = Kopirano

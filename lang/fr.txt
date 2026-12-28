@@ -94,6 +94,7 @@ again = Copier encore
 send = Envoyer par {x}
 sendOrder = Envoyer la commande
 demoSent = Ensuite, la commande vous sera envoyée
+demoTalk = Le client sera redirigé vers vous
 copyMsg = Copier le message
 copyOpen = Copier et ouvrir {x}
 copied = Copié

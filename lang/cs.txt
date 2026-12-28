@@ -94,6 +94,7 @@ again = Zkopírovat znovu
 send = Odeslat přes {x}
 sendOrder = Odeslat objednávku
 demoSent = Poté bude objednávka odeslána vám
+demoTalk = Zákazník bude přesměrován k vám
 copyMsg = Zkopírovat zprávu
 copyOpen = Zkopírovat a otevřít {x}
 copied = Zkopírováno

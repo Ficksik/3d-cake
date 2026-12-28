@@ -94,6 +94,7 @@ again = Kopeeri uuesti
 send = Saada: {x}
 sendOrder = Saada tellimus
 demoSent = Pärast seda saadetakse tellimus sulle
+demoTalk = Klient suunatakse sinu juurde
 copyMsg = Kopeeri sõnum
 copyOpen = Kopeeri ja ava {x}
 copied = Kopeeritud

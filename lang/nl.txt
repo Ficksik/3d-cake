@@ -94,6 +94,7 @@ again = Nog een keer kopiëren
 send = Verstuur via {x}
 sendOrder = Bestelling versturen
 demoSent = Daarna wordt de bestelling naar jou gestuurd
+demoTalk = De klant wordt naar jou doorgestuurd
 copyMsg = Bericht kopiëren
 copyOpen = Kopieer en open {x}
 copied = Gekopieerd

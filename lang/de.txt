@@ -94,6 +94,7 @@ again = Noch einmal kopieren
 send = In {x} senden
 sendOrder = Bestellung senden
 demoSent = Danach wird die Bestellung an dich gesendet
+demoTalk = Der Kunde wird an dich weitergeleitet
 copyMsg = Nachricht kopieren
 copyOpen = Kopieren und {x} öffnen
 copied = Kopiert

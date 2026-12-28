@@ -94,6 +94,7 @@ again = Másolás újra
 send = Küldés: {x}
 sendOrder = Rendelés elküldése
 demoSent = Ezután a rendelést neked küldjük el
+demoTalk = Az ügyfelet átirányítjuk hozzád
 copyMsg = Üzenet másolása
 copyOpen = Másolás és {x} megnyitása
 copied = Másolva

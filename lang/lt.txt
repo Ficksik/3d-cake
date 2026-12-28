@@ -94,6 +94,7 @@ again = Kopijuoti dar kartą
 send = Siųsti per {x}
 sendOrder = Siųsti užsakymą
 demoSent = Po to užsakymas bus išsiųstas tau
+demoTalk = Klientas bus nukreiptas pas tave
 copyMsg = Kopijuoti žinutę
 copyOpen = Kopijuoti ir atidaryti {x}
 copied = Nukopijuota

@@ -94,6 +94,7 @@ again = Kopiér igen
 send = Send i {x}
 sendOrder = Send bestillingen
 demoSent = Derefter bliver bestillingen sendt til dig
+demoTalk = Kunden bliver sendt videre til dig
 copyMsg = Kopiér beskeden
 copyOpen = Kopiér og åbn {x}
 copied = Kopieret
