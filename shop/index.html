@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#2a323b">
+<meta name="theme-color" content="#fffaf6">
 <title>Twelve Cherries, cakes to order</title>
 <meta name="description" content="Write a name on a cake, see the price and order it for the day you need. A sample site of an invented cake shop.">
 <meta property="og:title" content="Twelve Cherries, cakes to order">
@@ -21,37 +21,55 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M17 14Q18 5 25 3' fill='none' stroke='%23567a3a' stroke-width='2'/%3E%3Ccircle cx='15' cy='20' r='9' fill='%23b0122b'/%3E%3Ccircle cx='12' cy='17' r='2' fill='%23fff' opacity='.7'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
-<link rel="preload" as="image" href="img/hero.webp">
+<link rel="preload" as="image" href="img/cover.webp">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/cormorant-garamond.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/marck-script.woff2">
 <link rel="modulepreload" href="../shop.js">
 </head>
 <body>
-<p class="ribbon" data-w="ribbon">Sample site. The cake shop is invented and orders go nowhere.</p>
 <header>
-  <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 17Q14 7 24 4M22 19Q23 10 24 4"/><circle cx="10" cy="22" r="6"/><circle cx="22" cy="24" r="6"/></svg><span>Twelve <i>Cherries</i></span></a>
-  <nav aria-label="Twelve Cherries">
+  <button type="button" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h18"/><path d="M1 10h18"/><path d="M1 16h18"/></svg></button>
+  <a class="logo" href="#top"><svg viewBox="0 0 52 50" fill="currentColor" aria-hidden="true"><path d="M12 32Q28 21 29 6Q30 19 39 30" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M30 7Q18 -2 7 6Q14 17 30 7"/><circle cx="13" cy="34" r="11"/><circle cx="38" cy="36" r="11"/><path d="M7 33q0-4 4-5m21 7q0-4 4-5" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg><span>Twelve Cherries</span></a>
+  <nav id="menu" aria-label="Twelve Cherries">
     <a href="#cakes" data-w="cakes">Cakes</a>
     <a href="#flavours" data-w="flavours">Flavours</a>
     <a href="#shops" data-w="shops">Shops</a>
+    <a href="#personal" data-w="maker">Cake maker</a>
   </nav>
-  <select id="lang" aria-label="Language"></select>
-  <button type="button" class="main small" data-make data-w="make">Make your own</button>
+  <div class="lng"><b aria-hidden="true">EN</b><select id="lang" aria-label="Language"></select></div>
 </header>
 
 <main id="top">
-  <section class="hero dark">
+  <section class="cover">
+    <div class="wrap">
+      <p class="kicker"><span>♥</span> Twelve Cherries <span>♥</span></p>
+      <h1><span data-w="cover">Cakes for</span> <em data-w="coverEnd">special days</em></h1>
+      <p class="intro" data-w="coverMore">Pick a design from our collection or create your own cake in 3D.</p>
+      <p class="actions"><a class="main" href="#personal" data-w="create">Create a cake</a><a class="browse" href="#cakes" data-w="browse">View cakes</a></p>
+    </div>
+  </section>
+
+  <section id="cakes">
+    <div class="lead"><h2 data-w="ready">Cake collection</h2></div>
+    <div class="arrows"><button type="button">←</button><button type="button">→</button></div>
+    <ul id="window" class="wrap"></ul>
+  </section>
+
+  <section id="personal">
     <div class="wrap">
       <div class="says">
-        <p class="pill" data-w="pill">Two cake shops, every cake to order</p>
-        <h1><span data-w="ask">What shall we write</span> <em data-w="askEnd">on your cake?</em></h1>
+        <p class="pill" data-w="pill">Made to order</p>
+        <h2><span data-w="ask">Your cake,</span> <em data-w="askEnd">your words</em></h2>
         <p class="sub" data-w="askMore">Type a name and see it in icing. The price is there from the start.</p>
       </div>
       <div class="frame">
+        <svg class="art" viewBox="0 0 540 450" aria-hidden="true"><path d="M22 131Q44 131 46 99Q46 130 68 131Q46 132 46 162Q43 133 22 131Z M67 96V78 M59 87H75 M476 334Q494 334 495 309Q496 334 515 334Q496 335 495 361Q493 334 476 334Z"/><path d="M461 95C421 22 470 22 468 62C502 15 533 54 461 95Z M491 105l21 -9 M481 115l8 9"/></svg>
         <div class="stage"><img src="img/hero.webp" alt="" width="900" height="900"><canvas id="cake" aria-hidden="true"></canvas></div>
-        <div id="creams" role="group"></div>
+        <div class="palette"><div id="creams" role="group"></div><button type="button" id="turn" aria-label="360°"><svg viewBox="0 0 40 22" aria-hidden="true"><path d="M10 6C-7 12 7 19 20 19S47 12 30 6M14 15l6 4-6 3"/></svg>360°</button></div>
       </div>
       <form id="pick">
         <label for="words" data-w="words">Words on the cake</label>
-        <input id="words" type="text" autocomplete="off" enterkeyhint="done" spellcheck="false">
+        <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3Q18 2 21 6L8 20 3 21Z M14 6l4 4M4 16l4 4"/></svg><input id="words" type="text" autocomplete="off" enterkeyhint="done" spellcheck="false"><button type="button" id="clear">×</button></div>
         <p id="full" role="status" data-w="full" hidden>No more room on this size of cake.</p>
         <div id="ideas"></div>
         <div class="buy"><button class="main" data-w="pick">Choose flavour and size</button><p><b id="price">€85</b><span id="facts">1.5 kg, for 7 guests</span></p></div>
@@ -59,26 +77,21 @@
     </div>
   </section>
 
-  <section id="cakes" class="cream">
-    <div class="lead"><p class="eyebrow" data-w="cakes">Cakes</p><h2 data-w="ready">Ready cakes</h2><p data-w="readyMore">Change the colour, the flavour or the words of any of them.</p></div>
-    <ul id="window" class="wrap"></ul>
-  </section>
-
   <section id="flavours">
-    <div class="lead"><p class="eyebrow" data-w="flavours">Flavours</p><h2 data-w="inside">What's inside</h2><p data-w="insideMore">Every sponge goes with every cream and filling.</p></div>
+    <div class="lead"><h2 data-w="inside">What's inside</h2><p data-w="insideMore">Every sponge goes with every cream and filling.</p></div>
     <div class="wrap taste">
       <ul id="tastes"></ul>
       <div class="slice"><img id="cut" alt="" width="1000" height="560"><div><p><span id="about"></span> <b id="more"></b></p><button type="button" class="main" id="taste" data-w="taste">Make it with this flavour</button></div></div>
     </div>
   </section>
 
-  <section id="make" class="dark">
+  <section id="make">
     <div class="lead"><h2 data-w="make">Make your own</h2><p data-w="makeMore">Size, piping, fruit, lettering and the day you need it. The price is always in sight.</p></div>
     <div id="desk"></div>
     <div class="phone"><img src="img/cake-chocolate.webp" alt="" width="640" height="640" loading="lazy"><button type="button" class="main" data-make data-w="open">Open the cake maker</button></div>
   </section>
 
-  <section id="how" class="cream">
+  <section id="how">
     <div class="lead"><h2 data-w="how">How an order goes</h2></div>
     <ol class="wrap">
       <li><b data-w="step1">You build the cake</b><span data-w="step1more">You see the price at once and choose the day.</span></li>
@@ -88,16 +101,16 @@
   </section>
 
   <section id="shops">
-    <div class="lead"><p class="eyebrow" data-w="shops">Shops</p><h2 data-w="two">Two shops</h2><p data-w="lead">Please order 2 days ahead.</p></div>
+    <div class="lead"><h2 data-w="two">Two shops</h2><p data-w="lead">Please order 2 days ahead.</p></div>
     <div class="wrap where">
       <address><b>8 Mill Street</b><span data-w="hours1">Tuesday to Sunday, 8:00 to 19:00</span></address>
       <address><b>21 Harbour Lane</b><span data-w="hours2">Tuesday to Sunday, 9:00 to 20:00</span></address>
     </div>
-    <p class="write"><button type="button" class="main" id="write" data-w="write">Write to us</button></p>
+    <p class="wrap write"><button type="button" class="main" id="write" data-w="write">Write to us</button></p>
   </section>
 </main>
 
-<footer class="dark"><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 17Q14 7 24 4M22 19Q23 10 24 4"/><circle cx="10" cy="22" r="6"/><circle cx="22" cy="24" r="6"/></svg><span>Twelve <i>Cherries</i></span></a></footer>
+<footer><a class="logo" href="#top"><svg viewBox="0 0 52 50" fill="currentColor" aria-hidden="true"><path d="M12 32Q28 21 29 6Q30 19 39 30" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M30 7Q18 -2 7 6Q14 17 30 7"/><circle cx="13" cy="34" r="11"/><circle cx="38" cy="36" r="11"/><path d="M7 33q0-4 4-5m21 7q0-4 4-5" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg><span>Twelve Cherries</span></a><p class="ribbon" data-w="ribbon">Sample site. The cake shop is invented and orders go nowhere.</p></footer>
 
 <dialog id="sheet"><div class="bar"><b data-w="maker">Cake maker</b><button type="button" data-close data-w="close">Close</button></div><div class="hold" tabindex="-1" autofocus></div></dialog>
 <dialog id="demo"><h2 data-w="demo">This is a sample</h2><p data-w="demoMore">On your own site this button opens your messenger.</p><button type="button" class="main" data-close data-w="ok">Got it</button></dialog>

@@ -1,6 +1,6 @@
 # Licenses
 
-The stroke font, the cakes and the pictures on the buttons are made for this project by its own code. The photos of cakes, cream and fillings (art/cut) were generated for it with Google Gemini (Nano Banana 3); they are not photos of a real cake. The only third-party code on the page:
+The stroke font, the cakes and the pictures on the buttons are made for this project by its own code. The photos of cakes, cream and fillings (art/cut) were generated for it with Google Gemini (Nano Banana 3); they are not photos of a real cake. The cover and the photos of the ready cakes of the example shop (shop/img/cover.webp, shop/img/studio-*.webp) were generated with ChatGPT; they are not photos of real cakes either. The fonts of the example shop (Manrope, Cormorant Garamond, Marck Script) are under the SIL Open Font License, see shop/fonts/OFL.txt. The only third-party code on the page:
 
 ## three.js 0.180.0
 

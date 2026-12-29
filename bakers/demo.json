@@ -62,7 +62,7 @@
     { "id": "pistachio", "name": { "ru": "Фисташка", "en": "Pistachio" }, "code": "G2", "hex": "#c6d3a0", "photo": "", "for": ["cream", "ruffles", "accent"], "on": true },
     { "id": "sky", "name": { "ru": "Голубой", "en": "Sky" }, "code": "B1", "hex": "#bcd6e6", "photo": "", "for": ["cream", "ruffles", "accent"], "on": true },
     { "id": "lavender", "name": { "ru": "Лаванда", "en": "Lavender" }, "code": "P1", "hex": "#d3c3e6", "photo": "", "for": ["cream", "ruffles", "accent"], "on": true },
-    { "id": "chocolate", "name": { "ru": "Шоколад", "en": "Chocolate" }, "code": "C3", "hex": "#6b3a22", "photo": "", "for": ["cream", "ruffles", "accent", "text"], "on": true },
+    { "id": "chocolate", "name": { "ru": "Шоколад", "en": "Chocolate" }, "code": "C3", "hex": "#602a10", "photo": "", "for": ["cream", "ruffles", "accent", "text"], "on": true },
     { "id": "berry", "name": { "ru": "Ягодный", "en": "Berry" }, "code": "R6", "hex": "#c93a5b", "photo": "", "for": ["ruffles", "accent", "text"], "on": true },
     { "id": "plum", "name": { "ru": "Сливовый", "en": "Plum" }, "code": "P3", "hex": "#8e2442", "photo": "", "for": ["accent", "text"], "on": true },
     { "id": "caramel", "name": { "ru": "Карамель", "en": "Caramel" }, "code": "C1", "hex": "#c98a4b", "photo": "", "for": ["accent", "text"], "on": true }
