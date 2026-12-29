@@ -3865,11 +3865,11 @@ uniform vec3 uPic; uniform sampler2D picMap, picHills; vec2 gPic;
 ${ng}${jh}
 #if KIND == 1 || KIND == 2
 uniform sampler2D skinMap;
-// The skin seen along three axes and mixed: xyz its slope in the space of the cake, w how light it is.
-vec4 creamSkin() { vec3 w = pow( abs( vObjN ), vec3( 4.0 ) ); w /= w.x + w.y + w.z; vec3 p = vObj * GRAIN;
+// The skin seen along three axes and mixed: xyz its slope in the space of the cake, w how light it is. k: how small it is.
+vec4 creamSkin( float k ) { vec3 w = pow( abs( vObjN ), vec3( 4.0 ) ); w /= w.x + w.y + w.z; vec3 p = vObj * k;
   vec3 a = texture2D( skinMap, p.zy ).rgb - 0.5, b = texture2D( skinMap, p.xz + 0.37 ).rgb - 0.5, c = texture2D( skinMap, p.xy + 0.71 ).rgb - 0.5;
   return vec4( vec3( 0.0, a.g, a.r ) * w.x + vec3( b.r, 0.0, b.g ) * w.y + vec3( c.r, c.g, 0.0 ) * w.z, a.b * w.x + b.b * w.y + c.b * w.z ); }
-vec4 gSkin;
+vec4 gSkin; float gRich = 0.0; // gRich: 0 for a pastel cream, 1 for chocolate
 #endif
 uniform float uEven; float gCoat = 0.0, gFold = 1.0; // gFold: 0 at the bottom of a fold, 1 on its edge
 #define FOLD 1.25
@@ -3894,10 +3894,14 @@ vU = wall.z; vAlong = along;
 cutAway();
 #endif`).replace("#include <color_fragment>",`
 #if KIND == 1 || KIND == 2
-      gSkin = creamSkin(); diffuseColor.rgb *= 1.0 + 0.55 * ROUGH * gSkin.w;
-#endif
+      gSkin = creamSkin( GRAIN ); gRich = 1.0 - smoothstep( 0.04, 0.3, dot( diffuseColor.rgb, vec3( 0.2126, 0.7152, 0.0722 ) ) );
 #if KIND == 1
-      diffuseColor.rgb *= 1.0 + 0.09 * ( noise( vObj * 3.3 ) - 0.5 ); // cream spread by hand is never one even tone
+      // Cream spread by hand is never one even tone. On chocolate it is seen best: soft patches, some warmer and some cooler, small light dents, and a wall that is a little warmer near the plate, measured on a photo.
+      { float patches = creamSkin( 0.62 ).w, dent = smoothstep( 0.15, 0.3, - gSkin.w ), fine = mix( gSkin.w, max( gSkin.w, -0.12 ) + 0.42 * dent, gRich );
+        diffuseColor.rgb *= ( 1.0 + mix( 0.16, 0.7, gRich ) * patches + mix( 0.19, 1.05, gRich ) * fine ) * ( 1.0 + gRich * ( ( noise( vObj * 2.6 + 5.0 ) - 0.5 ) * vec3( 0.2, 0.0, -0.3 ) + ( 0.45 - vObj.y / uH ) * vec3( 0.24, 0.16, 0.06 ) * ( 1.0 - smoothstep( 0.6, 0.9, vObjN.y ) ) ) ); }
+#else
+      diffuseColor.rgb *= 1.0 + mix( 0.19, 0.5, gRich ) * gSkin.w;
+#endif
 #endif
 #ifdef STAR
       // uEven: on the light mesh of a phone a fold runs straight from edge to bottom, this gives it the same narrow bottom.
@@ -3956,7 +3960,7 @@ cutAway();
         if ( l > 1e-7 ) normal = normalize( normal - g / l * FOLD * ( 1.0 - smoothstep( 0.35, 1.0, gFold ) ) * ( 1.0 - smoothstep( 0.35, 0.9, far ) ) ); }
 #endif
 #if KIND == 1 || KIND == 2
-      if ( uFlags.w > 0.5 ) { vec3 g = normalMatrix * gSkin.xyz * ROUGH * 1.5; normal = normalize( normal - ( g - normal * dot( g, normal ) ) ); }
+      if ( uFlags.w > 0.5 ) { vec3 g = normalMatrix * gSkin.xyz * ROUGH * ( 1.5 + 1.8 * gRich ); normal = normalize( normal - ( g - normal * dot( g, normal ) ) ); }
 #endif
 #if KIND == 1
       if ( uFlags.w > 0.5 ) { const float e = 0.004; float h0 = relief( vObj ); vec3 g = vec3( relief( vObj + vec3( e, 0, 0 ) ), relief( vObj + vec3( 0, e, 0 ) ), relief( vObj + vec3( 0, 0, e ) ) ) - h0;
