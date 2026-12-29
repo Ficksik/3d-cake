@@ -1,0 +1,1514 @@
+{
+  "id": "cherries",
+  "name": "Twelve Cherries",
+  "currency": "EUR",
+  "convert": false,
+  "locale": "en",
+  "accent": "#b0122b",
+  "contact": {
+    "whatsapp": "",
+    "telegram": "",
+    "instagram": ""
+  },
+  "leadDays": 2,
+  "closedWeekdays": [
+    1
+  ],
+  "shapes": [
+    {
+      "id": "round",
+      "name": {
+        "ru": "Круг",
+        "en": "Round"
+      },
+      "on": true
+    },
+    {
+      "id": "heart",
+      "name": {
+        "ru": "Сердце",
+        "en": "Heart"
+      },
+      "on": true
+    },
+    {
+      "id": "oval",
+      "name": {
+        "ru": "Овал",
+        "en": "Oval"
+      },
+      "on": true
+    }
+  ],
+  "sizes": [
+    {
+      "id": "xs",
+      "name": {
+        "ru": "Бенто",
+        "en": "Bento"
+      },
+      "price": 26,
+      "diameterCm": 10,
+      "heightCm": 6.5,
+      "serves": 2,
+      "shapes": [
+        "round",
+        "heart"
+      ],
+      "on": true
+    },
+    {
+      "id": "s",
+      "name": {
+        "ru": "1 кг",
+        "en": "1 kg"
+      },
+      "price": 44,
+      "diameterCm": 14,
+      "heightCm": 8,
+      "serves": 5,
+      "shapes": [
+        "round",
+        "heart"
+      ],
+      "on": true
+    },
+    {
+      "id": "m",
+      "name": {
+        "ru": "1,5 кг",
+        "en": "1.5 kg"
+      },
+      "price": 66,
+      "diameterCm": 16,
+      "heightCm": 9,
+      "serves": 7,
+      "shapes": [
+        "round",
+        "heart",
+        "oval"
+      ],
+      "on": true
+    },
+    {
+      "id": "l",
+      "name": {
+        "ru": "2 кг",
+        "en": "2 kg"
+      },
+      "price": 88,
+      "diameterCm": 18,
+      "heightCm": 9.5,
+      "serves": 10,
+      "shapes": [
+        "round",
+        "heart",
+        "oval"
+      ],
+      "on": true
+    },
+    {
+      "id": "xl",
+      "name": {
+        "ru": "3 кг",
+        "en": "3 kg"
+      },
+      "price": 128,
+      "diameterCm": 22,
+      "heightCm": 10,
+      "serves": 15,
+      "shapes": [
+        "round",
+        "heart",
+        "oval"
+      ],
+      "on": true
+    }
+  ],
+  "coats": [
+    {
+      "id": "smooth",
+      "name": {
+        "ru": "Гладкий",
+        "en": "Smooth"
+      },
+      "price": 0,
+      "on": true
+    },
+    {
+      "id": "strokes",
+      "name": {
+        "ru": "Мазками",
+        "en": "Strokes"
+      },
+      "price": 0,
+      "on": true
+    }
+  ],
+  "flavors": [
+    {
+      "id": "vanilla",
+      "name": {
+        "ru": "Ваниль",
+        "en": "Vanilla"
+      },
+      "price": 0,
+      "on": true,
+      "recipe": {
+        "inner": "cheese",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Нежный, не очень сладкий",
+        "en": "Soft, not too sweet"
+      },
+      "photo": "assets/cut/vanilla.webp",
+      "sponge": "#f6d694"
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "ru": "Шоколад",
+        "en": "Chocolate"
+      },
+      "price": 3,
+      "on": true,
+      "recipe": {
+        "inner": "cheese",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Влажный, насыщенный",
+        "en": "Moist and rich"
+      },
+      "photo": "assets/cut/chocolate.webp",
+      "sponge": "#5e2f1a"
+    },
+    {
+      "id": "velvet",
+      "name": {
+        "ru": "Красный бархат",
+        "en": "Red velvet"
+      },
+      "price": 4,
+      "on": true,
+      "recipe": {
+        "inner": "cheese",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Влажный, с ноткой какао",
+        "en": "Moist, with a hint of cocoa"
+      },
+      "photo": "assets/cut/velvet.webp",
+      "sponge": "#b52a30"
+    },
+    {
+      "id": "honey",
+      "name": {
+        "ru": "Медовик",
+        "en": "Honey cake"
+      },
+      "price": 3,
+      "on": true,
+      "recipe": {
+        "inner": "sour",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Сладкий, тает во рту",
+        "en": "Sweet, melts in the mouth"
+      },
+      "photo": "assets/cut/honey.webp",
+      "thin": true,
+      "sponge": "#d59449"
+    },
+    {
+      "id": "lemon",
+      "name": {
+        "ru": "Лимон",
+        "en": "Lemon"
+      },
+      "price": 2,
+      "on": true,
+      "recipe": {
+        "inner": "cheese",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Лёгкий, с кислинкой",
+        "en": "Light and tangy"
+      },
+      "photo": "assets/cut/lemon.webp",
+      "sponge": "#f9e08a"
+    },
+    {
+      "id": "pistachio",
+      "name": {
+        "ru": "Фисташка",
+        "en": "Pistachio"
+      },
+      "price": 6,
+      "on": true,
+      "recipe": {
+        "inner": "cheese",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Ореховый, не приторный",
+        "en": "Nutty, gently sweet"
+      },
+      "photo": "assets/cut/pistachio.webp",
+      "sponge": "#c3c67c"
+    },
+    {
+      "id": "napoleon",
+      "name": {
+        "ru": "Наполеон",
+        "en": "Napoleon"
+      },
+      "price": 4,
+      "on": true,
+      "recipe": {
+        "inner": "custard",
+        "filling": "none"
+      },
+      "about": {
+        "ru": "Хрустящие слои, нежный крем",
+        "en": "Crisp layers, soft cream"
+      },
+      "photo": "assets/cut/napoleon.webp",
+      "thin": true,
+      "sponge": "#d9a860"
+    },
+    {
+      "id": "snickers",
+      "name": {
+        "ru": "Сникерс",
+        "en": "Snickers"
+      },
+      "price": 7,
+      "on": true,
+      "recipe": {
+        "inner": "peanut",
+        "filling": "peanuts"
+      },
+      "about": {
+        "ru": "Шоколад, карамель, арахис",
+        "en": "Chocolate, caramel, peanuts"
+      },
+      "photo": "assets/cut/chocolate.webp",
+      "sponge": "#5e2f1a"
+    }
+  ],
+  "creams": [
+    {
+      "id": "cheese",
+      "name": {
+        "ru": "Крем-чиз",
+        "en": "Cream cheese"
+      },
+      "price": 0,
+      "on": true,
+      "hex": "#fff0dc"
+    },
+    {
+      "id": "sour",
+      "name": {
+        "ru": "Сметанный",
+        "en": "Sour cream"
+      },
+      "price": 0,
+      "on": true,
+      "hex": "#fff7ec"
+    },
+    {
+      "id": "custard",
+      "name": {
+        "ru": "Заварной",
+        "en": "Custard"
+      },
+      "price": 0,
+      "on": true,
+      "hex": "#ffe9b4"
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "ru": "Шоколадный",
+        "en": "Chocolate cream"
+      },
+      "price": 2,
+      "on": true,
+      "hex": "#8a5638"
+    },
+    {
+      "id": "peanut",
+      "name": {
+        "ru": "Арахисовый крем-чиз",
+        "en": "Peanut cream cheese"
+      },
+      "price": 2,
+      "on": true,
+      "hex": "#e3b77c"
+    },
+    {
+      "id": "pistachio",
+      "name": {
+        "ru": "Фисташковый",
+        "en": "Pistachio cream"
+      },
+      "price": 3,
+      "on": true,
+      "hex": "#d9d79a"
+    }
+  ],
+  "fillings": [
+    {
+      "id": "none",
+      "name": {
+        "ru": "Без начинки",
+        "en": "No filling"
+      },
+      "price": 0,
+      "on": true,
+      "photo": "assets/cut/fill-none.webp"
+    },
+    {
+      "id": "raspberry",
+      "name": {
+        "ru": "Малина",
+        "en": "Raspberry"
+      },
+      "price": 2,
+      "on": true,
+      "photo": "assets/cut/fill-raspberry.webp",
+      "wet": 0.85,
+      "hex": "#c9143f"
+    },
+    {
+      "id": "cherry",
+      "name": {
+        "ru": "Вишня",
+        "en": "Cherry"
+      },
+      "price": 2,
+      "on": true,
+      "photo": "assets/cut/fill-cherry.webp",
+      "wet": 1,
+      "hex": "#7a0a1c"
+    },
+    {
+      "id": "caramel",
+      "name": {
+        "ru": "Солёная карамель",
+        "en": "Salted caramel"
+      },
+      "price": 3,
+      "on": true,
+      "photo": "assets/cut/fill-caramel.webp",
+      "wet": 0.95,
+      "hex": "#c06a16"
+    },
+    {
+      "id": "mango",
+      "name": {
+        "ru": "Манго",
+        "en": "Mango"
+      },
+      "price": 3,
+      "on": true,
+      "photo": "assets/cut/fill-mango.webp",
+      "wet": 0.8,
+      "hex": "#f59a12"
+    },
+    {
+      "id": "ganache",
+      "name": {
+        "ru": "Шоколадный ганаш",
+        "en": "Chocolate ganache"
+      },
+      "price": 3,
+      "on": true,
+      "photo": "assets/cut/fill-ganache.webp",
+      "wet": 0.6,
+      "hex": "#3a180d"
+    },
+    {
+      "id": "praline",
+      "name": {
+        "ru": "Пралине",
+        "en": "Praline"
+      },
+      "price": 4,
+      "on": true,
+      "photo": "assets/cut/fill-praline.webp",
+      "wet": 0.35,
+      "hex": "#a8692c"
+    },
+    {
+      "id": "cheesecake",
+      "name": {
+        "ru": "Чизкейк",
+        "en": "Cheesecake"
+      },
+      "price": 5,
+      "on": true,
+      "photo": "assets/cut/fill-cheesecake.webp",
+      "wet": 0.08,
+      "hex": "#f3d99a"
+    },
+    {
+      "id": "peanuts",
+      "name": {
+        "ru": "Арахис и карамель",
+        "en": "Peanuts and caramel"
+      },
+      "price": 4,
+      "on": true,
+      "photo": "assets/cut/fill-peanuts.webp",
+      "wet": 0.75,
+      "hex": "#a9601c"
+    }
+  ],
+  "colors": [
+    {
+      "id": "white",
+      "name": {
+        "ru": "Сливочный",
+        "en": "Cream white"
+      },
+      "code": "W1",
+      "hex": "#fbf3e6",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent",
+        "text"
+      ],
+      "on": true
+    },
+    {
+      "id": "rose",
+      "name": {
+        "ru": "Розовый",
+        "en": "Rose"
+      },
+      "code": "R2",
+      "hex": "#f6c9cf",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "strawberry",
+      "name": {
+        "ru": "Клубничный",
+        "en": "Strawberry"
+      },
+      "code": "R4",
+      "hex": "#ec8fa0",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent",
+        "text"
+      ],
+      "on": true
+    },
+    {
+      "id": "peach",
+      "name": {
+        "ru": "Персик",
+        "en": "Peach"
+      },
+      "code": "O1",
+      "hex": "#f9c6a1",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "lemon",
+      "name": {
+        "ru": "Лимонный",
+        "en": "Lemon"
+      },
+      "code": "Y2",
+      "hex": "#f8e19a",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "pistachio",
+      "name": {
+        "ru": "Фисташка",
+        "en": "Pistachio"
+      },
+      "code": "G2",
+      "hex": "#c6d3a0",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "sky",
+      "name": {
+        "ru": "Голубой",
+        "en": "Sky"
+      },
+      "code": "B1",
+      "hex": "#bcd6e6",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "lavender",
+      "name": {
+        "ru": "Лаванда",
+        "en": "Lavender"
+      },
+      "code": "P1",
+      "hex": "#d3c3e6",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent"
+      ],
+      "on": true
+    },
+    {
+      "id": "chocolate",
+      "name": {
+        "ru": "Шоколад",
+        "en": "Chocolate"
+      },
+      "code": "C3",
+      "hex": "#6b3a22",
+      "photo": "",
+      "for": [
+        "cream",
+        "ruffles",
+        "accent",
+        "text"
+      ],
+      "on": true
+    },
+    {
+      "id": "berry",
+      "name": {
+        "ru": "Ягодный",
+        "en": "Berry"
+      },
+      "code": "R6",
+      "hex": "#c93a5b",
+      "photo": "",
+      "for": [
+        "ruffles",
+        "accent",
+        "text"
+      ],
+      "on": true
+    },
+    {
+      "id": "plum",
+      "name": {
+        "ru": "Сливовый",
+        "en": "Plum"
+      },
+      "code": "P3",
+      "hex": "#8e2442",
+      "photo": "",
+      "for": [
+        "accent",
+        "text"
+      ],
+      "on": true
+    },
+    {
+      "id": "caramel",
+      "name": {
+        "ru": "Карамель",
+        "en": "Caramel"
+      },
+      "code": "C1",
+      "hex": "#c98a4b",
+      "photo": "",
+      "for": [
+        "accent",
+        "text"
+      ],
+      "on": true
+    }
+  ],
+  "ruffles": [
+    {
+      "id": "none",
+      "name": {
+        "ru": "Без рюшей",
+        "en": "None"
+      },
+      "price": 0,
+      "on": true
+    },
+    {
+      "id": "top",
+      "name": {
+        "ru": "Только сверху",
+        "en": "Top only"
+      },
+      "price": {
+        "xs": 2,
+        "s": 2,
+        "m": 3,
+        "l": 4,
+        "xl": 5
+      },
+      "on": true
+    },
+    {
+      "id": "beads",
+      "name": {
+        "ru": "Жемчужины",
+        "en": "Beads"
+      },
+      "price": {
+        "xs": 2,
+        "s": 3,
+        "m": 4,
+        "l": 5,
+        "xl": 6
+      },
+      "on": true
+    },
+    {
+      "id": "shell",
+      "name": {
+        "ru": "Ракушки",
+        "en": "Shells"
+      },
+      "price": {
+        "xs": 3,
+        "s": 4,
+        "m": 5,
+        "l": 6,
+        "xl": 8
+      },
+      "on": true
+    },
+    {
+      "id": "swags",
+      "name": {
+        "ru": "Ракушки и волны",
+        "en": "Shells and swags"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 8,
+        "l": 10,
+        "xl": 13
+      },
+      "on": true
+    },
+    {
+      "id": "lush",
+      "name": {
+        "ru": "Пышные",
+        "en": "Lush"
+      },
+      "price": {
+        "xs": 7,
+        "s": 9,
+        "m": 12,
+        "l": 15,
+        "xl": 19
+      },
+      "on": true
+    }
+  ],
+  "decor": [
+    {
+      "id": "cherries",
+      "name": {
+        "ru": "Вишни",
+        "en": "Cherries"
+      },
+      "price": {
+        "xs": 2,
+        "s": 3,
+        "m": 4,
+        "l": 5,
+        "xl": 7
+      },
+      "on": true
+    },
+    {
+      "id": "berries",
+      "name": {
+        "ru": "Клубника",
+        "en": "Strawberries"
+      },
+      "price": {
+        "xs": 4,
+        "s": 5,
+        "m": 6,
+        "l": 7,
+        "xl": 9
+      },
+      "on": true
+    },
+    {
+      "id": "drip",
+      "name": {
+        "ru": "Шоколад сверху",
+        "en": "Chocolate drip"
+      },
+      "price": {
+        "xs": 3,
+        "s": 4,
+        "m": 5,
+        "l": 6,
+        "xl": 7
+      },
+      "on": true
+    },
+    {
+      "id": "roses",
+      "name": {
+        "ru": "Розы",
+        "en": "Roses"
+      },
+      "price": {
+        "xs": 3,
+        "s": 3,
+        "m": 4,
+        "l": 5,
+        "xl": 6
+      },
+      "colors": 1,
+      "on": true
+    },
+    {
+      "id": "bows",
+      "name": {
+        "ru": "Бантики",
+        "en": "Bows"
+      },
+      "price": {
+        "xs": 3,
+        "s": 4,
+        "m": 5,
+        "l": 6,
+        "xl": 8
+      },
+      "colors": 1,
+      "on": true
+    },
+    {
+      "id": "hearts",
+      "name": {
+        "ru": "Сердечки",
+        "en": "Hearts"
+      },
+      "price": {
+        "xs": 2,
+        "s": 3,
+        "m": 3,
+        "l": 4,
+        "xl": 5
+      },
+      "place": "side",
+      "colors": 1,
+      "on": true
+    },
+    {
+      "id": "dots",
+      "name": {
+        "ru": "Горошек",
+        "en": "Polka dots"
+      },
+      "price": {
+        "xs": 2,
+        "s": 2,
+        "m": 3,
+        "l": 3,
+        "xl": 4
+      },
+      "place": "side",
+      "colors": 3,
+      "on": true
+    },
+    {
+      "id": "sprinkles",
+      "name": {
+        "ru": "Посыпка",
+        "en": "Sprinkles"
+      },
+      "price": {
+        "xs": 1,
+        "s": 2,
+        "m": 2,
+        "l": 3,
+        "xl": 3
+      },
+      "place": "both",
+      "kinds": [
+        {
+          "id": "mix",
+          "name": {
+            "ru": "Микс",
+            "en": "Mix"
+          },
+          "hex": [
+            "#ec5f86",
+            "#fffaf0",
+            "#f7a24b",
+            "#f6cf5a",
+            "#6fb6d6"
+          ]
+        },
+        {
+          "id": "pastel",
+          "name": {
+            "ru": "Пастель",
+            "en": "Pastel"
+          },
+          "hex": [
+            "#f7b2c1",
+            "#fffaf0",
+            "#cfe0b4",
+            "#f8e3a0",
+            "#bfd9ea"
+          ]
+        },
+        {
+          "id": "choco",
+          "name": {
+            "ru": "Шоколад",
+            "en": "Chocolate"
+          },
+          "hex": [
+            "#4d210d",
+            "#6b3a22",
+            "#fbf3e6"
+          ]
+        }
+      ],
+      "on": true
+    },
+    {
+      "id": "pearls",
+      "name": {
+        "ru": "Сахарный жемчуг",
+        "en": "Sugar pearls"
+      },
+      "price": {
+        "xs": 1,
+        "s": 2,
+        "m": 3,
+        "l": 3,
+        "xl": 4
+      },
+      "place": "both",
+      "kinds": [
+        {
+          "id": "white",
+          "name": {
+            "ru": "Белый",
+            "en": "White"
+          },
+          "hex": [
+            "#fff1e2"
+          ]
+        },
+        {
+          "id": "gold",
+          "name": {
+            "ru": "Золото",
+            "en": "Gold"
+          },
+          "hex": [
+            "#dcae4c"
+          ]
+        },
+        {
+          "id": "silver",
+          "name": {
+            "ru": "Серебро",
+            "en": "Silver"
+          },
+          "hex": [
+            "#c9ced6"
+          ]
+        }
+      ],
+      "on": true
+    },
+    {
+      "id": "glitter",
+      "name": {
+        "ru": "Блёстки",
+        "en": "Glitter"
+      },
+      "price": {
+        "xs": 1,
+        "s": 1,
+        "m": 1,
+        "l": 2,
+        "xl": 2
+      },
+      "place": "both",
+      "kinds": [
+        {
+          "id": "gold",
+          "name": {
+            "ru": "Золото",
+            "en": "Gold"
+          },
+          "hex": [
+            "#e0ac3f"
+          ]
+        },
+        {
+          "id": "silver",
+          "name": {
+            "ru": "Серебро",
+            "en": "Silver"
+          },
+          "hex": [
+            "#d5d9e0"
+          ]
+        },
+        {
+          "id": "pearl",
+          "name": {
+            "ru": "Перламутр",
+            "en": "Pearl"
+          },
+          "hex": [
+            "#f6d9dc"
+          ]
+        }
+      ],
+      "on": true
+    }
+  ],
+  "pictures": [
+    {
+      "id": "none",
+      "name": {
+        "ru": "Без рисунка",
+        "en": "No picture"
+      },
+      "price": 0,
+      "on": true
+    },
+    {
+      "id": "photo",
+      "name": {
+        "ru": "Фото",
+        "en": "Photo"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "drawing",
+      "name": {
+        "ru": "Свой рисунок",
+        "en": "Own drawing"
+      },
+      "price": {
+        "xs": 8,
+        "s": 9,
+        "m": 10,
+        "l": 12,
+        "xl": 15
+      },
+      "on": true
+    },
+    {
+      "id": "bear",
+      "name": {
+        "ru": "Мишка",
+        "en": "Bear"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "cat",
+      "name": {
+        "ru": "Котик",
+        "en": "Cat"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "bunny",
+      "name": {
+        "ru": "Зайка",
+        "en": "Bunny"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "dino",
+      "name": {
+        "ru": "Динозавр",
+        "en": "Dinosaur"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "rainbow",
+      "name": {
+        "ru": "Радуга",
+        "en": "Rainbow"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    },
+    {
+      "id": "daisies",
+      "name": {
+        "ru": "Ромашки",
+        "en": "Daisies"
+      },
+      "price": {
+        "xs": 5,
+        "s": 6,
+        "m": 7,
+        "l": 8,
+        "xl": 10
+      },
+      "on": true
+    }
+  ],
+  "text": {
+    "maxChars": 40,
+    "price": 0,
+    "ideas": {
+      "ru": [
+        "С днём рождения",
+        "Люблю",
+        "Ура, 30!",
+        "Маме ♥",
+        "Ты лучшая"
+      ],
+      "en": [
+        "Happy birthday",
+        "Love you",
+        "Hooray, 30!",
+        "Mum ♥",
+        "Be mine"
+      ]
+    }
+  },
+  "start": {
+    "shape": "round",
+    "size": "m",
+    "flavor": "lemon",
+    "inner": "cheese",
+    "filling": "raspberry",
+    "colors": {
+      "cream": "lemon",
+      "ruffles": "white",
+      "accent": "strawberry",
+      "text": "plum"
+    },
+    "coat": "smooth",
+    "ruffles": "swags",
+    "decor": [
+      "cherries",
+      "pearls"
+    ],
+    "text": "Love you"
+  },
+  "pairs": [
+    {
+      "cream": "white",
+      "ruffles": "rose",
+      "text": "plum",
+      "accent": "berry"
+    },
+    {
+      "cream": "rose",
+      "ruffles": "white",
+      "text": "plum",
+      "accent": "strawberry"
+    },
+    {
+      "cream": "strawberry",
+      "ruffles": "white",
+      "text": "white",
+      "accent": "rose"
+    },
+    {
+      "cream": "peach",
+      "ruffles": "white",
+      "text": "chocolate",
+      "accent": "strawberry"
+    },
+    {
+      "cream": "lemon",
+      "ruffles": "white",
+      "text": "chocolate",
+      "accent": "peach"
+    },
+    {
+      "cream": "pistachio",
+      "ruffles": "rose",
+      "text": "plum",
+      "accent": "white"
+    },
+    {
+      "cream": "sky",
+      "ruffles": "white",
+      "text": "chocolate",
+      "accent": "lemon"
+    },
+    {
+      "cream": "lavender",
+      "ruffles": "white",
+      "text": "plum",
+      "accent": "rose"
+    },
+    {
+      "cream": "chocolate",
+      "ruffles": "peach",
+      "text": "white",
+      "accent": "caramel"
+    }
+  ],
+  "looks": [
+    {
+      "shape": "heart",
+      "coat": "smooth",
+      "ruffles": "swags",
+      "decor": [
+        "cherries"
+      ],
+      "colors": {
+        "cream": "white",
+        "ruffles": "rose",
+        "accent": "berry",
+        "text": "plum"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "smooth",
+      "ruffles": "lush",
+      "decor": [
+        "cherries",
+        "pearls"
+      ],
+      "colors": {
+        "cream": "strawberry",
+        "ruffles": "white",
+        "accent": "rose",
+        "text": "white"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "strokes",
+      "ruffles": "shell",
+      "decor": [
+        "berries",
+        "drip"
+      ],
+      "colors": {
+        "cream": "white",
+        "ruffles": "white",
+        "accent": "strawberry",
+        "text": "white"
+      }
+    },
+    {
+      "shape": "heart",
+      "coat": "smooth",
+      "ruffles": "lush",
+      "decor": [
+        "bows"
+      ],
+      "colors": {
+        "cream": "rose",
+        "ruffles": "white",
+        "accent": "berry",
+        "text": "plum"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "smooth",
+      "ruffles": "swags",
+      "decor": [
+        "roses",
+        "pearls"
+      ],
+      "colors": {
+        "cream": "lavender",
+        "ruffles": "white",
+        "accent": "rose",
+        "text": "plum"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "smooth",
+      "ruffles": "shell",
+      "decor": [
+        "drip",
+        "cherries"
+      ],
+      "colors": {
+        "cream": "chocolate",
+        "ruffles": "peach",
+        "accent": "caramel",
+        "text": "white"
+      }
+    },
+    {
+      "shape": "oval",
+      "coat": "smooth",
+      "ruffles": "swags",
+      "decor": [
+        "roses"
+      ],
+      "colors": {
+        "cream": "sky",
+        "ruffles": "white",
+        "accent": "lemon",
+        "text": "chocolate"
+      }
+    },
+    {
+      "shape": "heart",
+      "coat": "smooth",
+      "ruffles": "swags",
+      "decor": [
+        "pearls"
+      ],
+      "colors": {
+        "cream": "pistachio",
+        "ruffles": "rose",
+        "accent": "white",
+        "text": "plum"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "strokes",
+      "ruffles": "beads",
+      "decor": [
+        "berries",
+        "hearts"
+      ],
+      "colors": {
+        "cream": "rose",
+        "ruffles": "white",
+        "accent": "berry",
+        "text": "berry"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "smooth",
+      "ruffles": "shell",
+      "decor": [
+        "sprinkles",
+        "dots"
+      ],
+      "colors": {
+        "cream": "lemon",
+        "ruffles": "white",
+        "accent": "strawberry",
+        "text": "chocolate"
+      }
+    },
+    {
+      "shape": "round",
+      "coat": "smooth",
+      "ruffles": "lush",
+      "decor": [
+        "berries"
+      ],
+      "colors": {
+        "cream": "peach",
+        "ruffles": "white",
+        "accent": "strawberry",
+        "text": "chocolate"
+      }
+    },
+    {
+      "shape": "oval",
+      "coat": "strokes",
+      "ruffles": "shell",
+      "decor": [
+        "cherries",
+        "bows"
+      ],
+      "colors": {
+        "cream": "white",
+        "ruffles": "strawberry",
+        "accent": "berry",
+        "text": "plum"
+      }
+    }
+  ],
+  "getting": [
+    {
+      "id": "mill",
+      "name": {
+        "en": "Pick up: 8 Mill Street",
+        "ru": "Самовывоз: 8 Mill Street",
+        "es": "Recogida: 8 Mill Street",
+        "de": "Abholung: 8 Mill Street",
+        "it": "Ritiro: 8 Mill Street",
+        "fr": "Retrait : 8 Mill Street",
+        "pl": "Odbiór: 8 Mill Street",
+        "cs": "Vyzvednutí: 8 Mill Street"
+      },
+      "price": 0,
+      "note": {
+        "ru": "Кондитер передаст торт в коробке и расскажет, как везти. В дороге за торт отвечаете вы.",
+        "en": "The baker hands you the boxed cake and explains how to carry it. On the way the cake is your responsibility."
+      }
+    },
+    {
+      "id": "harbour",
+      "name": {
+        "en": "Pick up: 21 Harbour Lane",
+        "ru": "Самовывоз: 21 Harbour Lane",
+        "es": "Recogida: 21 Harbour Lane",
+        "de": "Abholung: 21 Harbour Lane",
+        "it": "Ritiro: 21 Harbour Lane",
+        "fr": "Retrait : 21 Harbour Lane",
+        "pl": "Odbiór: 21 Harbour Lane",
+        "cs": "Vyzvednutí: 21 Harbour Lane"
+      },
+      "price": 0,
+      "note": {
+        "ru": "Кондитер передаст торт в коробке и расскажет, как везти. В дороге за торт отвечаете вы.",
+        "en": "The baker hands you the boxed cake and explains how to carry it. On the way the cake is your responsibility."
+      }
+    },
+    {
+      "id": "delivery",
+      "name": {
+        "ru": "Доставка",
+        "en": "Delivery"
+      },
+      "price": 10,
+      "ask": [
+        "address",
+        "time"
+      ],
+      "note": {
+        "ru": "По городу. В дороге за торт отвечает кондитер.",
+        "en": "Within the city. On the way the baker is responsible for the cake."
+      }
+    }
+  ],
+  "rules": [
+    {
+      "if": {
+        "size": "xs"
+      },
+      "deny": {
+        "ruffles": [
+          "lush"
+        ]
+      },
+      "why": {
+        "ru": "На бенто мало места для пышных рюшей",
+        "en": "A bento has no room for lush piping"
+      },
+      "fix": {
+        "size": "s"
+      }
+    },
+    {
+      "if": {
+        "decor": "cherries"
+      },
+      "deny": {
+        "decor": [
+          "berries"
+        ]
+      },
+      "why": {
+        "ru": "Сверху есть место только для одних ягод",
+        "en": "There is room on top for one kind of fruit"
+      },
+      "swap": true
+    }
+  ]
+}

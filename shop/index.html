@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2a323b">
+<title>Twelve Cherries, cakes to order</title>
+<meta name="description" content="Write a name on a cake, see the price and order it for the day you need. A sample site of an invented cake shop.">
+<meta property="og:title" content="Twelve Cherries, cakes to order">
+<meta property="og:description" content="Write a name on a cake, see the price and order it.">
+<meta property="og:type" content="website">
+<!-- A chat needs whole addresses here. They change if the site moves. -->
+<meta property="og:url" content="https://ficksik.github.io/3d-cake/shop/">
+<meta property="og:image" content="https://ficksik.github.io/3d-cake/shop/img/link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M17 14Q18 5 25 3' fill='none' stroke='%23567a3a' stroke-width='2'/%3E%3Ccircle cx='15' cy='20' r='9' fill='%23b0122b'/%3E%3Ccircle cx='12' cy='17' r='2' fill='%23fff' opacity='.7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="img/hero.webp">
+<link rel="modulepreload" href="../shop.js">
+</head>
+<body>
+<p class="ribbon" data-w="ribbon">Sample site. The cake shop is invented and orders go nowhere.</p>
+<header>
+  <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 17Q14 7 24 4M22 19Q23 10 24 4"/><circle cx="10" cy="22" r="6"/><circle cx="22" cy="24" r="6"/></svg><span>Twelve <i>Cherries</i></span></a>
+  <nav aria-label="Twelve Cherries">
+    <a href="#cakes" data-w="cakes">Cakes</a>
+    <a href="#flavours" data-w="flavours">Flavours</a>
+    <a href="#shops" data-w="shops">Shops</a>
+  </nav>
+  <select id="lang" aria-label="Language"></select>
+  <button type="button" class="main small" data-make data-w="make">Make your own</button>
+</header>
+
+<main id="top">
+  <section class="hero dark">
+    <div class="wrap">
+      <div class="says">
+        <p class="pill" data-w="pill">Two cake shops, every cake to order</p>
+        <h1><span data-w="ask">What shall we write</span> <em data-w="askEnd">on your cake?</em></h1>
+        <p class="sub" data-w="askMore">Type a name and see it in icing. The price is there from the start.</p>
+      </div>
+      <div class="frame">
+        <div class="stage"><img src="img/hero.webp" alt="" width="900" height="900"><canvas id="cake" aria-hidden="true"></canvas></div>
+        <div id="creams" role="group"></div>
+      </div>
+      <form id="pick">
+        <label for="words" data-w="words">Words on the cake</label>
+        <input id="words" type="text" autocomplete="off" enterkeyhint="done" spellcheck="false">
+        <p id="full" role="status" data-w="full" hidden>No more room on this size of cake.</p>
+        <div id="ideas"></div>
+        <div class="buy"><button class="main" data-w="pick">Choose flavour and size</button><p><b id="price">€85</b><span id="facts">1.5 kg, for 7 guests</span></p></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="cakes" class="cream">
+    <div class="lead"><p class="eyebrow" data-w="cakes">Cakes</p><h2 data-w="ready">Ready cakes</h2><p data-w="readyMore">Change the colour, the flavour or the words of any of them.</p></div>
+    <ul id="window" class="wrap"></ul>
+  </section>
+
+  <section id="flavours">
+    <div class="lead"><p class="eyebrow" data-w="flavours">Flavours</p><h2 data-w="inside">What's inside</h2><p data-w="insideMore">Every sponge goes with every cream and filling.</p></div>
+    <div class="wrap taste">
+      <ul id="tastes"></ul>
+      <div class="slice"><img id="cut" alt="" width="1000" height="560"><div><p><span id="about"></span> <b id="more"></b></p><button type="button" class="main" id="taste" data-w="taste">Make it with this flavour</button></div></div>
+    </div>
+  </section>
+
+  <section id="make" class="dark">
+    <div class="lead"><h2 data-w="make">Make your own</h2><p data-w="makeMore">Size, piping, fruit, lettering and the day you need it. The price is always in sight.</p></div>
+    <div id="desk"></div>
+    <div class="phone"><img src="img/cake-chocolate.webp" alt="" width="640" height="640" loading="lazy"><button type="button" class="main" data-make data-w="open">Open the cake maker</button></div>
+  </section>
+
+  <section id="how" class="cream">
+    <div class="lead"><h2 data-w="how">How an order goes</h2></div>
+    <ol class="wrap">
+      <li><b data-w="step1">You build the cake</b><span data-w="step1more">You see the price at once and choose the day.</span></li>
+      <li><b data-w="step2">We reply</b><span data-w="step2more">The order reaches us as a message. It counts once we have answered.</span></li>
+      <li><b data-w="step3">You collect it</b><span data-w="step3more">From either shop.</span></li>
+    </ol>
+  </section>
+
+  <section id="shops">
+    <div class="lead"><p class="eyebrow" data-w="shops">Shops</p><h2 data-w="two">Two shops</h2><p data-w="lead">Please order 2 days ahead.</p></div>
+    <div class="wrap where">
+      <address><b>8 Mill Street</b><span data-w="hours1">Tuesday to Sunday, 8:00 to 19:00</span></address>
+      <address><b>21 Harbour Lane</b><span data-w="hours2">Tuesday to Sunday, 9:00 to 20:00</span></address>
+    </div>
+    <p class="write"><button type="button" class="main" id="write" data-w="write">Write to us</button></p>
+  </section>
+</main>
+
+<footer class="dark"><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M12 17Q14 7 24 4M22 19Q23 10 24 4"/><circle cx="10" cy="22" r="6"/><circle cx="22" cy="24" r="6"/></svg><span>Twelve <i>Cherries</i></span></a></footer>
+
+<dialog id="sheet"><div class="bar"><b data-w="maker">Cake maker</b><button type="button" data-close data-w="close">Close</button></div><div class="hold" tabindex="-1" autofocus></div></dialog>
+<dialog id="demo"><h2 data-w="demo">This is a sample</h2><p data-w="demoMore">On your own site this button opens your messenger.</p><button type="button" class="main" data-close data-w="ok">Got it</button></dialog>
+<script type="module" src="../shop.js"></script>
+</body>
+</html>
